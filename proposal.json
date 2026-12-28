@@ -1,0 +1,14 @@
+{
+  "id":"MM-DEMO-001","version":"1.0","customer":"Alex Morgan","location":"Janesville, WI (fictional test property)","date":"December 27, 2026",
+  "title":"Roof restoration & protection",
+  "finding":"Sample inspection assumes surface staining, a few exposed fasteners, and aging seal points; rejuvenation eligibility is assumed only for this demonstration.",
+  "replacement":"$20,000–$26,000","replacementNote":"Fictional comparison only; not a replacement quote.",
+  "options":[
+    {"id":"essentials","name":"Essentials","outcome":"Address immediate roof repairs","price":1795,"includes":["Roof tune-up and visual inspection","Seal exposed fasteners and vulnerable seal points","Minor shingle repairs within agreed scope","Photo documentation of completed work"],"excludes":"Roof cleaning, rejuvenation and replacement are not included."},
+    {"id":"enhanced","name":"Enhanced","outcome":"Clean, repair and rejuvenate","price":4895,"recommended":true,"includes":["Everything in Essentials","Soft-wash roof cleaning","Roof rejuvenation treatment, if eligibility confirmed","Documented condition and completion photos"],"excludes":"Replacement, hidden damage, and repairs outside the agreed scope are excluded."},
+    {"id":"complete","name":"Complete","outcome":"Restore and maintain","price":6495,"includes":["Everything in Enhanced","Two planned follow-up roof maintenance visits","Visual review of roof seal points at each visit","Photo update after each follow-up visit"],"excludes":"Replacement, hidden damage and work beyond the listed visits are excluded."}
+  ],
+  "addon":{"id":"gutter","name":"Gutter cleaning","price":450,"scope":"Remove loose debris from accessible gutters and clear accessible downspouts; collect related debris."},
+  "terms":"Fictional pricing; no taxes or financing represented. For test only: two near-equal whole-dollar payments, at start and completion. No warranty or financing is represented. Actual scope, eligibility, terms and pricing require approval before a customer quote."
+}
+
